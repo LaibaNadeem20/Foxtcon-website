@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+   <head>
+    <head>
+      <title>Title</title>
+      <!-- Required meta tags -->
+      <meta charset="utf-8" />
+      <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      />
+
+      <!-- Bootstrap CSS v5.2.1 -->
+      <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+          crossorigin="anonymous"
+      />
+      <!-- Font Awesome CDN -->
+        <!-- Font Awesome 6.5.0 CDN -->
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+integrity="sha512-MxB/8xZqV9fb0BmcNjxCrzC8yCl3qCm8Ib1u6P6DH0zJWDObBx2bKSTJ1KM3fqih97ZyXr4k8q0R5lzL1Isn4g=="
+crossorigin="anonymous"
+referrerpolicy="no-referrer"
+/>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+<!-- Include jQuery BEFORE your scroll script -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+
+
+      <link rel="stylesheet" href="./css/managemnet.css">
+  </head>
+   </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+              <div class="container-lg d-flex align-items-center justify-content-between flex-wrap">
+                
+                <!-- Logo -->
+                <div class="logo-wrapper">
+                  <a href="index.html">
+                    <img src="Assets/images/foxtcon-logo.svg" alt="logo" class="img-fluid">
+                  </a>
+                </div>
+            
+                <!-- Menu (Desktop) -->
+                <div class="menu-wrapper d-none d-lg-block">
+                  <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-white" href="advantage.html">Foxtcon Advantage</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="management.html">Management Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="/career">Careers</a></li>
+                  </ul>
+                </div>
+            
+                <!-- Sign In Button (Desktop) -->
+                <div class="btn-wrapper d-none d-lg-block">
+                  <button class="btn btn-outline-light">Sign In</button>
+                </div>
+            
+                <!-- Mobile Toggle Button -->
+                <div class="expand-toggle d-lg-none">
+                  <button class="toggle-btn" id="menuToggleBtn" aria-label="Toggle Menu">
+                    <span class="bar top-bar"></span>
+                    <span class="bar middle-bar"></span>
+                    <span class="bar bottom-bar"></span>
+                  </button>
+                </div>
+              </div>
+            
+              <!-- Mobile Sidebar -->
+              <div class="mobile-sidebar" id="mobileSidebar">
+                <ul class="nav flex-column">
+                  <li class="nav-item"><a class="nav-link" href="/foxtcon-advantage">Foxtcon Advantage</a></li>
+                  <li class="nav-item"><a class="nav-link" href="/management-service">Management Services</a></li>
+                  <li class="nav-item"><a class="nav-link" href="/portfolio">Portfolio</a></li>
+                  <li class="nav-item"><a class="nav-link" href="/career">Careers</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">Sign In</a></li>
+                </ul>
+              </div>
+            
+              <!-- Overlay -->
+              <div class="overlay" id="sidebarOverlay"></div>
+            </nav>
+            
+          </header>
+        <main>
+            <div class="home-hero-wrapper position-relative">
+                <!-- Background Video -->
+                <video autoplay muted loop playsinline disablepictureinpicture class="video-bg position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+                  <source src="https://foxtconhospitality.com/videos/banner-video.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+          
+                <!-- Overlay -->
+                <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+          
+                <!-- Hero Text Content -->
+                <div class="container hero position-relative z-1 text-white d-flex align-items-end justify-content-start">
+                  <h1 class="display-4 fw-bold mb-5">
+                   Performance is our language. <br>Hospitality is our craft
+                  </h1>
+                </div>
+              </div><br>
+              <!-- 3rd portion -->
+              <div class="overview-wrapper container">
+                <div class="heading-overview">
+                  <h2>
+                    <span>Overview<img alt="icon" src="./Assets/images/underline-heading.svg"></span>
+                  </h2>
+                  <p>Foxtcon Hotels &amp; Resorts is built on a results-driven paradigm with hands-on experts across the hospitality industry. As entrepreneurs and operators at heart, we have a deep understanding of developing, operating&nbsp;and renovating our properties.
+              
+                  </p>
+                </div>
+                <div class="main-overview-card row">
+                  <div class="col-md-6 col-lg-4 mb-3">
+                    <div class="overview-card">
+                      <svg width="101" height="100" viewBox="0 0 101 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="0.333252" width="100" height="100" rx="20" fill="#FFF9DB"></rect><path d="M67.729 43.5899L66.966 43.1655C66.8475 43.0996 66.7893 43.0665 66.7321 43.0322C66.1631 42.6914 65.6836 42.2206 65.3336 41.6572C65.2984 41.6005 65.2653 41.5411 65.1974 41.4236C65.1296 41.3063 65.0953 41.2468 65.0638 41.188C64.7499 40.6019 64.5801 39.9487 64.5699 39.2839C64.5689 39.2171 64.5691 39.1488 64.5714 39.0131L64.5863 38.1271C64.6102 36.7094 64.6221 35.9983 64.4229 35.3601C64.2459 34.7933 63.9498 34.2712 63.5545 33.8281C63.1075 33.3273 62.4889 32.97 61.2504 32.2562L60.2216 31.6634C58.9866 30.9517 58.3688 30.5957 57.7131 30.46C57.133 30.3399 56.5343 30.3455 55.9563 30.4753C55.304 30.6217 54.694 30.987 53.4746 31.7171L53.4677 31.7204L52.7306 32.1618C52.614 32.2315 52.555 32.2667 52.4966 32.2992C51.9169 32.6215 51.2697 32.7998 50.6067 32.821C50.5399 32.8232 50.4719 32.8232 50.336 32.8232C50.2009 32.8232 50.13 32.8232 50.0634 32.821C49.3989 32.7997 48.7504 32.6205 48.1697 32.2968C48.1112 32.2642 48.0533 32.2287 47.9365 32.1586L47.1947 31.7133C45.9671 30.9762 45.3523 30.6072 44.6963 30.46C44.116 30.3298 43.5153 30.3262 42.9331 30.4478C42.2757 30.5851 41.6578 30.9437 40.422 31.661L40.4165 31.6634L39.4005 32.2531L39.3893 32.2599C38.1646 32.9707 37.5508 33.327 37.1076 33.8258C36.7144 34.2684 36.4204 34.7897 36.2445 35.355C36.0456 35.9941 36.0562 36.7067 36.0802 38.1311L36.0951 39.0158C36.0973 39.1498 36.1012 39.2164 36.1003 39.2823C36.0904 39.9484 35.9184 40.6029 35.6036 41.19C35.5724 41.248 35.5389 41.3061 35.4719 41.4221C35.4048 41.5382 35.3724 41.5959 35.3376 41.6519C34.9861 42.2182 34.5044 42.6919 33.9319 43.0332C33.8752 43.067 33.8155 43.0995 33.6983 43.1645L32.945 43.5819C31.6918 44.2764 31.0653 44.624 30.6094 45.1186C30.2061 45.5562 29.9015 46.0752 29.7155 46.6404C29.5053 47.2794 29.5055 47.9959 29.5087 49.4287L29.5114 50.5998C29.5146 52.0231 29.5191 52.7342 29.7298 53.3689C29.9161 53.9303 30.2186 54.4463 30.6196 54.8812C31.0729 55.3728 31.6931 55.7182 32.9369 56.4101L33.6834 56.8254C33.8105 56.8961 33.8744 56.931 33.9357 56.9679C34.503 57.3095 34.9809 57.7818 35.3295 58.3449C35.3671 58.4058 35.4033 58.4689 35.4755 58.5952C35.5469 58.7199 35.5834 58.7822 35.6165 58.8447C35.922 59.4233 36.0856 60.0661 36.0968 60.7202C36.098 60.7909 36.097 60.8624 36.0945 61.0061L36.0802 61.8551C36.0561 63.2844 36.0456 63.9999 36.2456 64.6407C36.4226 65.2076 36.7183 65.7296 37.1137 66.1727C37.5607 66.6736 38.1802 67.0306 39.4188 67.7443L40.4474 68.337C41.6825 69.0488 42.2998 69.4043 42.9555 69.54C43.5356 69.6601 44.1346 69.6554 44.7126 69.5257C45.3659 69.379 45.978 69.0125 47.2008 68.2803L47.9379 67.8389C48.0546 67.7691 48.1136 67.7341 48.172 67.7016C48.7518 67.3793 49.3983 67.2001 50.0613 67.1789C50.1281 67.1767 50.1961 67.1767 50.332 67.1767C50.4682 67.1767 50.5361 67.1767 50.6031 67.1789C51.2675 67.2002 51.918 67.38 52.4987 67.7037C52.5497 67.7321 52.6009 67.7629 52.6908 67.8169L53.4745 68.2874C54.7023 69.0245 55.3157 69.3924 55.9717 69.5396C56.5521 69.6698 57.1533 69.6751 57.7355 69.5535C58.3927 69.4163 59.0118 69.0569 60.2469 68.3401L61.2782 67.7416C62.5036 67.0303 63.1181 66.6737 63.5614 66.1747C63.9547 65.7321 64.249 65.2111 64.4249 64.6457C64.6223 64.0113 64.6104 63.3042 64.5868 61.9003L64.5714 60.9847C64.5692 60.8507 64.5689 60.7841 64.5699 60.7182C64.5797 60.052 64.7489 59.3971 65.0638 58.81C65.0948 58.752 65.1286 58.6935 65.1954 58.5779C65.2625 58.4618 65.2972 58.404 65.3319 58.348C65.6834 57.7816 66.1656 57.3076 66.7382 56.9662C66.7941 56.9329 66.8517 56.9009 66.9662 56.8375L66.9701 56.8357L67.7234 56.4183C68.9766 55.7237 69.6043 55.3758 70.0602 54.8812C70.4634 54.4436 70.7677 53.9253 70.9537 53.3601C71.1626 52.7249 71.161 52.0126 71.1578 50.5965L71.1551 49.4002C71.1518 47.977 71.1501 47.2659 70.9394 46.6313C70.753 46.0698 70.4489 45.5538 70.0479 45.1189C69.595 44.6278 68.9739 44.2823 67.7326 43.5917L67.729 43.5899Z" stroke="#E67700" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M42.0006 50.0004C42.0006 54.6028 45.7316 58.3337 50.3339 58.3337C54.9363 58.3337 58.6673 54.6028 58.6673 50.0004C58.6673 45.398 54.9363 41.6671 50.3339 41.6671C45.7316 41.6671 42.0006 45.398 42.0006 50.0004Z" stroke="#E67700" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+              
+                        </path>
+                      </svg>
+                      <h2>Business Development</h2>
+                      <p>We offer a clear asset and development plan with relationships across major brands and networks, from due diligence and brand support to transactions and sourcing.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4 mb-3">
+                    <div class="overview-card">
+                      <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" rx="20" fill="#FFFCED"></rect><path d="M29.1665 66.6667H33.3332M33.3332 66.6667H54.1665M33.3332 66.6667V37.9171C33.3332 35.5835 33.3332 34.4159 33.7873 33.5246C34.1868 32.7406 34.8237 32.1036 35.6077 31.7041C36.499 31.25 37.6667 31.25 40.0002 31.25H47.5002C49.8338 31.25 50.9989 31.25 51.8902 31.7041C52.6742 32.1036 53.3133 32.7406 53.7128 33.5246C54.1665 34.415 54.1665 35.5812 54.1665 37.9102V50M54.1665 66.6667H66.6665M54.1665 66.6667V50M66.6665 66.6667H70.8332M66.6665 66.6667V50C66.6665 48.0586 66.6663 47.0883 66.3491 46.3226C65.9262 45.3017 65.1158 44.4901 64.0949 44.0672C63.3292 43.75 62.3574 43.75 60.416 43.75C58.4745 43.75 57.5038 43.75 56.7381 44.0672C55.7172 44.4901 54.9066 45.3017 54.4837 46.3226C54.1665 47.0883 54.1665 48.0586 54.1665 50M39.5832 45.8333H47.9165M39.5832 39.5833H47.9165" stroke="#F1C644" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                        <h2>Hotel Operations</h2>
+                        <p>The success of your hotel is the result of seamless operations, from guest experiences to financial management. With an intricate knowledge of market dynamics and hands-on management, Crescent ensures your hotels are profitable.</p>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-3">
+                      <div class="overview-card">
+                        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="100" height="100" rx="20" fill="#EBFBEE"></rect>
+                          <path d="M43.75 68.75H56.25M50 31.25C43.0964 31.25 37.5 36.8464 37.5 43.75C37.5 46.2802 38.2518 48.6348 39.5441 50.6027C41.5314 53.6288 42.5242 55.1409 42.6532 55.3669C43.8006 57.3771 43.5893 56.6681 43.7337 58.9783C43.75 59.238 43.75 59.631 43.75 60.4167C43.75 61.5673 44.6827 62.5 45.8333 62.5L54.1667 62.5C55.3173 62.5 56.25 61.5673 56.25 60.4167C56.25 59.631 56.25 59.238 56.2662 58.9783C56.4106 56.6681 56.1982 57.3771 57.3456 55.3669C57.4746 55.1409 58.469 53.6288 60.4563 50.6027C61.7487 48.6348 62.5004 46.2802 62.5004 43.75C62.5004 36.8464 56.9036 31.25 50 31.25Z" stroke="#37B24D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                        <h2>Commercial Strategy</h2>
+                        <p>Our multi-faceted plans include direct sales, eCommerce, revenue management and digital marketing to help your hotel business achieve greater occupancy, increased revenue and return on investment.</p>
+                      </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 mb-3">
+                      <div class="overview-card">
+                        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="100" height="100" rx="20" fill="#FFF2F2"></rect>
+                          <path d="M63.7614 31.0312L57.4434 38.2556C59.5499 40.7763 60.9361 43.8194 61.4552 47.0632L75.7867 31.0312H63.7614Z" fill="#F72B13"></path>
+                          <path d="M24.168 31.0312H35.5823C35.5823 31.0312 36.9212 35.038 37.1605 37.2882C37.1605 37.2882 34.5488 39.7167 33.6426 41.3611L24.168 31.0312Z" fill="#F72B13"></path>
+                          <path d="M37.3795 74.344C37.1691 74.5646 36.9553 74.7835 36.738 75.0007H25.502L38.4792 60.7049L41.595 57.2734C41.595 57.2734 44.8737 66.3 37.3795 74.344Z" fill="#F72B13"></path><path d="M74.7533 75.0001H59.1439L55.8499 71.1359L52.668 67.4499C55.782 65.1471 58.275 62.1065 59.9228 58.6016L61.7811 60.638L74.7533 75.0001Z" fill="#F72B13"></path><path d="M42.1345 34.9273C41.9527 34.9244 41.7713 34.9449 41.5948 34.9884C40.8111 35.2197 40.0562 35.539 39.3445 35.9404C39.3445 34.5047 38.7285 32.4632 38.031 30.6202C37.1554 28.2885 36.1524 26.2826 36.127 26.2266C41.4217 29.8973 42.1345 34.9273 42.1345 34.9273Z" fill="url(#paint0_linear_531_3590)"></path>
+                          <path d="M57.6674 51.5827C56.7357 57.5851 53.4621 62.3148 50.1529 65.7004C47.7609 68.1583 45.0299 70.2618 42.0428 71.9472C45.7236 67.4924 44.9549 60.0034 44.9549 60.0034C43.4581 50.3303 33.7544 52.5551 33.7544 52.5551C27.5636 52.998 25.9854 49.8008 25.9854 49.8008C26.3627 49.6314 26.6981 49.3811 26.9679 49.0677C27.1278 48.8704 27.2347 48.6356 27.2785 48.3855C27.327 47.9228 27.2156 47.4574 26.9629 47.0669C26.7837 46.761 26.5626 46.4817 26.3061 46.237C31.4481 45.6312 33.7544 43.6914 33.7544 43.6914C35.0526 43.1823 37.1756 40.5299 37.1756 40.5299C38.7331 38.8103 40.7127 37.5274 42.9184 36.8083C46.2531 35.79 50.3464 36.2737 53.1567 38.4272C53.7096 38.8503 54.2088 39.3393 54.6433 39.8833C55.5891 41.0902 56.3241 42.4483 56.8172 43.9002C57.7018 46.3583 57.9931 48.9906 57.6674 51.5827Z" fill="url(#paint1_linear_531_3590)"></path><path d="M52.7955 39.7999C52.3882 43.8728 48.463 45.5885 48.463 45.5885C48.551 45.4243 48.6276 45.2542 48.6921 45.0794C48.9066 44.5988 49.0175 44.0784 49.0175 43.5521C49.0175 43.0257 48.9066 42.5053 48.6921 42.0247C47.6179 38.7257 43.2649 39.0515 43.2649 39.0515C45.78 34.8462 40.8365 25.1222 40.7754 25C41.366 25.2546 41.9311 25.5091 42.4656 25.7738L42.6133 25.8451C54.1294 31.5777 52.7955 39.7999 52.7955 39.7999Z" fill="url(#paint2_linear_531_3590)"></path><path d="M49.5318 42.3086C49.5318 42.3086 49.3231 44.5742 48.7071 45.0782C48.9918 44.3102 49.0593 43.4785 48.9021 42.6747C48.745 41.8708 48.3692 41.1258 47.8161 40.5216C46.7165 39.3965 45.0822 39.1165 44.1098 39.0554C43.8385 39.0381 43.5665 39.0381 43.2952 39.0554C45.8102 34.8501 40.8668 25.1261 40.8057 25.0039C41.3962 25.2585 41.9613 25.513 42.4959 25.7778L42.8319 26.0985C42.8319 26.0985 50.153 32.6711 49.5318 42.3086Z" fill="#FDA704"></path><path d="M47.816 40.5215C46.7164 39.3964 45.0821 39.1164 44.1097 39.0553L44.1861 38.9484C46.9098 36.4028 43.677 29.7844 43.6006 29.6367C48.4168 36.5148 47.816 40.5215 47.816 40.5215Z" fill="#FFE72E"></path><path opacity="0.11" d="M37.3794 74.344C40.1999 67.9342 38.4791 60.7049 38.4791 60.7049L41.5948 57.2734C41.5948 57.2734 44.8735 66.3 37.3794 74.344Z" fill="black"></path><path d="M47.0068 49.1148L34.8746 48.8653L31.6774 49.1148L27.2634 49.4712L26.9528 49.0639C27.1127 48.8666 27.2196 48.6318 27.2634 48.3816C27.3119 47.919 27.2005 47.4536 26.9478 47.063C27.751 47.0292 28.5516 46.9493 29.3457 46.8238C31.0291 46.5962 32.6777 46.1601 34.2535 45.5255C35.3768 45.0224 36.4683 44.4511 37.522 43.8149C37.9898 43.5619 38.4359 43.2707 38.8559 42.9443C39.4437 42.4654 40.0947 42.0697 40.7905 41.7683C42.092 41.1587 43.5491 40.9632 44.9652 41.2083C46.2949 41.509 47.4957 42.2216 48.3966 43.2447C48.3966 43.2447 51.1662 46.3248 47.0068 49.1148Z" fill="url(#paint3_linear_531_3590)"></path><path opacity="0.11" d="M61.7913 60.6533C60.9067 64.6642 58.8366 68.3165 55.8499 71.1359L52.668 67.4499C55.782 65.1471 58.275 62.1065 59.9228 58.6016L61.7913 60.6533Z" fill="black"></path><path d="M41.595 34.9893C40.8114 35.2205 40.0564 35.5399 39.3448 35.9413C39.3448 34.5056 38.7287 32.4641 38.0312 30.6211C39.6487 31.6665 40.8956 33.1949 41.595 34.9893Z" fill="#FDA704"></path><path d="M51.8637 58.8417C51.7256 61.2142 51.1454 63.54 50.153 65.6994C48.2258 67.6605 46.0901 69.4052 43.784 70.9025C42.72 71.5949 42.048 71.9208 42.048 71.9208C42.3866 71.513 42.6946 71.0808 42.9695 70.6276C45.5863 66.1576 44.955 60.0177 44.955 60.0177C43.9368 53.3993 39.0493 52.3454 36.0761 52.3454C35.2915 52.3396 34.5085 52.4147 33.7393 52.5694C27.5485 53.0123 25.9702 49.8151 25.9702 49.8151C26.8255 49.3976 27.1819 48.8936 27.2634 48.3998C27.4466 48.4303 27.6554 48.4863 27.7725 48.4965C30.4831 48.6965 33.2082 48.5252 35.8725 47.9874C38.5758 47.519 41.3505 47.1015 44.0539 47.8041C46.2789 48.3966 48.2349 49.7311 49.5981 51.5868C51.1529 53.6789 51.9516 56.2366 51.8637 58.8417Z" fill="#FDA704"></path><path d="M42.9697 70.6275C45.5865 66.1575 44.9552 60.0176 44.9552 60.0176C43.937 53.3991 39.0495 52.3452 36.0763 52.3452V52.3045C36.0763 52.3045 30.9852 52.4165 28.9487 51.0674C28.9487 51.0674 31.4587 51.999 37.2065 50.9248C37.2065 50.9248 42.4707 49.9575 45.7494 55.461C45.724 55.4457 49.9903 62.665 42.9697 70.6275Z" fill="#FFE72E"></path><path d="M51.8638 58.8401C51.7257 61.2126 51.1456 63.5384 50.1532 65.6978C48.2259 67.6589 46.0903 69.4036 43.7842 70.901C53.1824 61.4671 49.6797 51.8296 49.583 51.5547C51.1498 53.653 51.9544 56.2229 51.8638 58.8401Z" fill="#FFE72E"></path><path d="M57.6674 51.5824C56.7358 57.5849 53.4622 62.3145 50.1529 65.7001C51.8737 61.7596 52.0825 58.9493 51.7312 56.6125C51.4629 54.698 50.6834 52.8913 49.4747 51.3825C48.2661 49.8737 46.673 48.7187 44.8633 48.039C50.5908 46.7306 52.8563 53.3541 52.8563 53.3541C58.1409 45.9262 53.2433 38.5899 53.1414 38.4219C53.6944 38.845 54.1936 39.3339 54.628 39.8779C55.5739 41.0848 56.3089 42.4429 56.802 43.8948C57.6925 46.3533 57.9891 48.9875 57.6674 51.5824Z" fill="url(#paint4_linear_531_3590)"></path><path d="M38.769 45.2862C38.8912 45.3167 39.161 45.0774 39.2323 45.0163C39.7923 44.5531 40.0418 43.8454 40.6069 43.3923C41.1112 42.9991 41.7168 42.7572 42.3532 42.6948C42.6545 42.6642 42.9581 42.6642 43.2594 42.6948C43.4325 42.6948 43.6056 42.7355 43.7685 42.7661C43.9314 42.7966 44.242 42.9442 44.3336 42.9035C43.8958 43.1262 43.5304 43.4687 43.2798 43.8912C42.976 44.3487 42.5829 44.7401 42.1241 45.0418C41.6233 45.3012 41.0636 45.4258 40.5 45.4033C39.9204 45.45 39.3371 45.4105 38.769 45.2862Z" fill="black"></path><path d="M24.728 47.8232C25.1301 47.8232 25.4561 47.4973 25.4561 47.0952C25.4561 46.6931 25.1301 46.3672 24.728 46.3672C24.3259 46.3672 24 46.6931 24 47.0952C24 47.4973 24.3259 47.8232 24.728 47.8232Z" fill="black"></path><defs><linearGradient id="paint0_linear_531_3590" x1="41.9919" y1="35.1564" x2="35.3226" y2="28.4921" gradientUnits="userSpaceOnUse"><stop stop-color="#BB862A"></stop><stop offset="0.06" stop-color="#C48E24"></stop><stop offset="0.17" stop-color="#DBA414"></stop><stop offset="0.24" stop-color="#F0B706"></stop><stop offset="0.68" stop-color="#FEF387"></stop><stop offset="0.84" stop-color="#ECCB64"></stop><stop offset="1" stop-color="#BB862A"></stop></linearGradient><linearGradient id="paint1_linear_531_3590" x1="41.89" y1="55.8694" x2="41.89" y2="36.9253" gradientUnits="userSpaceOnUse"><stop stop-color="#BB862A"></stop>
+                            <stop offset="0.06" stop-color="#C48E24"></stop><stop offset="0.17" stop-color="#DBA414"></stop>
+                            <stop offset="0.24" stop-color="#F0B706"></stop><stop offset="0.68" stop-color="#FEF387"></stop>
+                            <stop offset="0.84" stop-color="#ECCB64"></stop><stop offset="1" stop-color="#BB862A"></stop></linearGradient><linearGradient id="paint2_linear_531_3590" x1="40.8059" y1="35.2943" x2="52.8566" y2="35.2943" gradientUnits="userSpaceOnUse"><stop stop-color="#BB862A"></stop><stop offset="0.06" stop-color="#C48E24"></stop>
+                              <stop offset="0.17" stop-color="#DBA414"></stop><stop offset="0.24" stop-color="#F0B706"></stop><stop offset="0.68" stop-color="#FEF387"></stop>
+                              <stop offset="0.84" stop-color="#ECCB64"></stop>
+                              <stop offset="1" stop-color="#BB862A"></stop>
+                            </linearGradient><linearGradient id="paint3_linear_531_3590" x1="26.9885" y1="47.7045" x2="48.4221" y2="44.6397" gradientUnits="userSpaceOnUse"><stop stop-opacity="0.1"></stop>
+                              <stop offset="1" stop-opacity="0"></stop></linearGradient>
+                              <linearGradient id="paint4_linear_531_3590" x1="47.6685" y1="50.1824" x2="54.679" y2="53.4967" gradientUnits="userSpaceOnUse"><stop stop-opacity="0"></stop>
+                                <stop offset="1" stop-opacity="0.1"></stop></linearGradient></defs></svg>
+                                <h2>Foxtcon Restaurant Group</h2><p>Our group of talented restaurateurs offers dynamic solutions and direction for the development, launch and operations of hotel and resort restaurants. From concept and design to culinary arts, our team offers creativity and experience to drive revenue.</p>
+                              </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-3">
+                              <div class="overview-card">
+                                <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" rx="20" fill="#FFF9F2"></rect>
+                                  <path d="M43.7498 56.25L47.9165 60.4167L56.2498 52.0833M52.0832 31.2518C51.8842 31.25 51.6608 31.25 51.4055 31.25H42.0836C39.75 31.25 38.5824 31.25 37.6911 31.7041C36.9071 32.1036 36.2701 32.7406 35.8706 33.5246C35.4165 34.4159 35.4165 35.5835 35.4165 37.9171V62.0837C35.4165 64.4173 35.4165 65.5835 35.8706 66.4748C36.2701 67.2588 36.9071 67.8968 37.6911 68.2963C38.5815 68.75 39.7478 68.75 42.0768 68.75L57.9229 68.75C60.2519 68.75 61.4165 68.75 62.3069 68.2963C63.0909 67.8968 63.73 67.2588 64.1295 66.4748C64.5832 65.5843 64.5832 64.4198 64.5832 62.0908V44.4285C64.5832 44.1728 64.5831 43.9492 64.5812 43.75M52.0832 31.2518C52.6782 31.2572 53.0547 31.2788 53.4141 31.3651C53.8392 31.4672 54.2454 31.636 54.6182 31.8644C55.0385 32.122 55.3995 32.483 56.1196 33.2031L62.6311 39.7145C63.3517 40.4352 63.71 40.7945 63.9677 41.215C64.1961 41.5878 64.3651 41.9943 64.4672 42.4194C64.5534 42.7787 64.5756 43.1552 64.5812 43.75M52.0832 31.2518V37.0833C52.0832 39.4169 52.0832 40.5828 52.5373 41.4741C52.9368 42.2582 53.5737 42.8968 54.3577 43.2963C55.2482 43.75 56.4144 43.75 58.7434 43.75H64.5812M64.5812 43.75H64.5836" stroke="#FBAF55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                                <h2>Project Management</h2>
+                                <p>Project Management at Crescent is a turnkey operation with oversight of the entire capital improvement project process. Our team has a solid background in all aspects of hospitality, including extensive capital projects and procurement.</p>
+                              </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-3">
+                              <div class="overview-card">
+                                <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <rect width="100" height="100" rx="20" fill="#EBF2FF"></rect>
+                                  <path d="M48.4057 29.9461C47.64 30.2632 46.9535 30.9497 45.5808 32.3224C44.2083 33.6949 43.5216 34.3816 43.2045 35.1472C42.7816 36.1682 42.7816 37.3154 43.2045 38.3364C43.5216 39.1021 44.208 39.7885 45.5808 41.1613C46.9528 42.5333 47.6401 43.2206 48.4056 43.5377C49.4266 43.9605 50.5738 43.9605 51.5948 43.5376C52.3605 43.2205 53.0469 42.5341 54.4197 41.1613C55.7925 39.7885 56.4768 39.1021 56.794 38.3364C57.2169 37.3154 57.2169 36.1682 56.794 35.1472C56.4768 34.3815 55.7925 33.6952 54.4197 32.3224C53.0469 30.9497 52.3605 30.2632 51.5948 29.9461C50.5738 29.5232 49.4266 29.5232 48.4057 29.9461Z" stroke="#4973C7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M35.1468 43.2039C34.3811 43.5211 33.6947 44.2075 32.3219 45.5803C30.9495 46.9527 30.2627 47.6395 29.9456 48.4051C29.5227 49.426 29.5227 50.5733 29.9456 51.5942C30.2628 52.3599 30.9492 53.0463 32.3219 54.4191C33.694 55.7911 34.3812 56.4784 35.1467 56.7955C36.1677 57.2184 37.3149 57.2184 38.3359 56.7955C39.1016 56.4783 39.788 55.7919 41.1608 54.4191C42.5336 53.0463 43.218 52.3599 43.5351 51.5942C43.958 50.5733 43.958 49.426 43.5351 48.4051C43.218 47.6394 42.5336 46.9531 41.1608 45.5803C39.788 44.2075 39.1016 43.5211 38.3359 43.2039C37.3149 42.781 36.1677 42.781 35.1468 43.2039Z" stroke="#4973C7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M58.8396 45.5803C57.4672 46.9527 56.7805 47.6395 56.4633 48.4051C56.0404 49.426 56.0404 50.5733 56.4633 51.5942C56.7805 52.3599 57.4669 53.0463 58.8397 54.4191C60.2117 55.7911 60.899 56.4784 61.6645 56.7955C62.6854 57.2184 63.8327 57.2184 64.8536 56.7955C65.6193 56.4783 66.3057 55.7919 67.6785 54.4191C69.0513 53.0464 69.7357 52.3599 70.0529 51.5942C70.4758 50.5733 70.4758 49.426 70.0529 48.4051C69.7357 47.6394 69.0513 46.9531 67.6785 45.5803C66.3057 44.2075 65.6193 43.5211 64.8536 43.2039C63.8327 42.781 62.6855 42.781 61.6645 43.2039C60.8988 43.5211 60.2124 44.2075 58.8396 45.5803Z" stroke="#4973C7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M48.4057 56.4628C47.6399 56.78 46.9535 57.4664 45.5808 58.8392C44.2083 60.2116 43.5216 60.8983 43.2045 61.6639C42.7816 62.6849 42.7816 63.8321 43.2045 64.8531C43.5216 65.6188 44.208 66.3052 45.5808 67.678C46.9528 69.05 47.6401 69.7373 48.4056 70.0544C49.4266 70.4773 50.5738 70.4773 51.5948 70.0544C52.3605 69.7372 53.0469 69.0508 54.4197 67.678C55.7925 66.3052 56.4768 65.6188 56.794 64.8531C57.2169 63.8321 57.2169 62.6849 56.794 61.6639C56.4768 60.8982 55.7925 60.212 54.4197 58.8392C53.0469 57.4664 52.3605 56.78 51.5948 56.4628C50.5738 56.0399 49.4266 56.0399 48.4057 56.4628Z" stroke="#4973C7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                                  <h2>Technology</h2>
+                                  <p>Power your productivity, operations and business intelligence with technology services, platforms and alliances that ensure your hotels and resorts run at peak performance.</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                <!-- 4th portion -->
+               
+                <div class="business-wrapper container">
+                  <div class="heading-overview">
+                    <h2>
+                      Business 
+                      <span>Development<img alt="icon" src="./Assets/images/underline-heading.svg"></span>
+                    </h2>
+                    <p>Foxtcon business model has always been to grow strategically with quality owners, never growing for the sake of growth. The goal of Crescent Hotels & Resorts Business Development is to assist owners in finding the best opportunities and operate effectively for a quick return on investment. 
+                
+                    </p>
+                  </div>
+                  <div class="business-main">
+                    <div class="business-trum ">
+                      <div class="business-img ">
+                        <img src="Assets/images/hotel-img-3.svg" alt="">
+                      </div>
+                      <div class="business-content">
+                        <h2>
+                          Development Services and
+                          <span>Strategies<img alt="icon" src="./Assets/images/underline-heading.svg"></span>
+                        </h2>
+                        <p>To complement our hospitality management services, Crescent offers a full range of hotel development services. From pre-opening services to turn-key project management, our passionate team with years of expertise will take your property in the right direction for a successful opening.</p>
+                      </div>
+                    </div>
+
+                    <!-- 2nd row -->
+                    <div class="business-row">
+                      
+                      <div class="business-text">
+                        <h2>
+                          Deal 
+                          <span>Sourcing<img alt="icon" src="./Assets/images/underline-heading.svg"></span>
+                        </h2>
+                        <p>
+                          Crescent provides a broad range of services for hospitality investors. Our seasoned team helps source deals, underwrite and evaluate hotel acquisitions. Through our extensive network, Crescent connects investors with high-yielding investment opportunities with a focus on the top Metro Statistical Areas in the United States and major Canadian markets. Crescent's expertise in value-add is illustrated through improving operations or rebranding and renovating.
+                        </p>
+                      </div> <br>
+                      <div class="business-image">
+                        <img src="Assets/images/hotel-img-3.svg" alt="Hotel Development Services">
+                      </div>
+                    </div><br>
+                     <!-- 3rd row -->
+                     <div class="business-trum ">
+                      <div class="business-img ">
+                        <img src="Assets/images/hotel-img-3.svg" alt="">
+                      </div>
+                      <div class="business-content">
+                        <h2>
+                          Pre-Opening and Procurement 
+                          <span>Services<img alt="icon" src="./Assets/images/underline-heading.svg"></span>
+                        </h2>
+                        <p>Crescent is an industry leader with extensive pre-opening and procurement experience. We have successfully opened more than 80 hotels across North America under internationally recognized brands within the Marriott, Hilton, Hyatt and IHG brand families, as well as independent resorts and boutiques. From design and architecture reviews to brand evaluations and debt sourcing, our hands-on approach and pre-opening expertise ensure your hotel ramps and stabilizes quickly.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              <!-- 5th portion -->
+               <div class="operation-wrappper container">
+                <div class="heading-overview">
+                  <h2>
+                    Business 
+                    <span>Development<img alt="icon" src="./Assets/images/underline-heading.svg"></span>
+                  </h2>
+                  <p>Foxtcon business model has always been to grow strategically with quality owners, never growing for the sake of growth. The goal of Crescent Hotels & Resorts Business Development is to assist owners in finding the best opportunities and operate effectively for a quick return on investment. 
+              
+                  </p>
+                </div>
+                  
+
+                <div class="romo row">
+                  <div class=" col-lg-6 order-1 order-lg-1">
+                    <div class="operation-card">
+                      <div class="content-layer">
+                        <h1>Proactive Operations</h1>
+                        <p>We work as an extension of your hotel ownership to execute a sound business plan for your business.</p>
+                        <p>Provide hands-on, professional hotel and resort management services</p>
+                        <p>Deliver superior financial performance while improving asset value</p>
+                      </div>
+                      <div class="image-wrappper">
+                        <img src="Assets/images/operation-1.jpg" alt="img">
+                      </div>
+                    </div>
+                  </div>
+                  <div class=" col-lg-6 order-3 order-lg-2 ">
+                    <div class="operation-card">
+                      <div class="content-layer">
+                        <h1>Proactive Operations</h1>
+                        <p>We work as an extension of your hotel ownership to execute a sound business plan for your business.</p>
+                        <p>Provide hands-on, professional hotel and resort management services</p>
+                        <p>Deliver superior financial performance while improving asset value</p>
+                      </div>
+                      <div class="image-wrappper">
+                        <img src="Assets/images/operation-1.jpg" alt="img">
+                      </div>
+                    </div>
+                  </div>
+                  <div class=" col-lg-6 order-2 order-lg-3 mt-5">
+                    <div class="operation-card">
+                      <div class="content-layer">
+                        <h1>Proactive Operations</h1>
+                        <p>We work as an extension of your hotel ownership to execute a sound business plan for your business.</p>
+                        <p>Provide hands-on, professional hotel and resort management services</p>
+                        <p>Deliver superior financial performance while improving asset value</p>
+                      </div>
+                      <div class="image-wrappper">
+                        <img src="Assets/images/operation-1.jpg" alt="img">
+                      </div>
+                    </div>
+                  </div>
+                  <div class=" col-lg-6 order-4 order-lg-4 mt-5">
+                    <div class="operation-card">
+                      <div class="content-layer">
+                        <h1>Proactive Operations</h1>
+                        <p>We work as an extension of your hotel ownership to execute a sound business plan for your business.</p>
+                        <p>Provide hands-on, professional hotel and resort management services</p>
+                        <p>Deliver superior financial performance while improving asset value</p>
+                      </div>
+                      <div class="image-wrappper">
+                        <img src="Assets/images/operation-1.jpg" alt="img">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+                <!-- 6th section -->
+                 <div>
+                  <div class="lifestyle-section container">
+                    <div class="lifestyle-image-box">
+                        <img class="lifestyle-main-image" src="Assets/images/core-3.jpg" alt="img">
+                        <div class="lifestyle-overlay-image">
+                            <img src="Assets/images/style-3.jpg" alt="img">
+                        </div>
+                    </div>
+                    <div class="lifestyle-content">
+                        
+                        <div class="lifestyle-heading">
+                          <p>Commercial Strategy</p>
+                            <h2>A Powerful Approach to<br>
+                              <span class="position-relative d-inline-block text-warningg">
+                                Revenue Generationicon
+                                <img src="Assets/images/underline-heading.svg" alt="underline" class="img-underline position-absolute start-0  ">
+                              </span>
+                            </h2>
+                        </div>
+                        <div class="lifestyle-text">
+                          <h2>Revenue Management</h2>
+                            <p>From brand strategies and due diligence to data analysis, we ensure your asset is generating revenue and maximizing your investment.</p>
+                            <h2>Integrated Marketing + Digital Solutions</h2>
+                            <p>We oversee all of your marketing platforms to ensure online presence and profitability, including omnichannel monitoring.</p>
+                            <h2>Direct Sales</h2>
+                            <p>Our experienced team develops a custom marketing plan using competitive intelligence, tracking tools, sales campaigns and brand maximization.</p>
+                        </div>
+                        
+                    </div>
+                         </div>
+
+                         <div class="strategy-section container">
+                          
+                          <div class="content-wrapper">
+                              
+                              <div class="section-heading">
+                                  <p class="section-tagline">Commercial Strategy</p>
+                                  <h2 class="main-heading">
+                                      A Powerful Approach to<br>
+                                      <span class="highlighted-text position-relative d-inline-block text-warningg">
+                                          Revenue Generationicon
+                                          <img src="Assets/images/underline-heading.svg" alt="underline" class="underline-image position-absolute start-0">
+                                      </span>
+                                  </h2>
+                              </div>
+                      
+                              <div class="details-content">
+                                  <div class="info-block">
+                                      <h2 class="info-title">Revenue Management</h2>
+                                      <p class="info-text">From brand strategies and due diligence to data analysis, we ensure your asset is generating revenue and maximizing your investment.</p>
+                                  </div>
+                                  <div class="info-block">
+                                      <h2 class="info-title">Integrated Marketing + Digital Solutions</h2>
+                                      <p class="info-text">We oversee all of your marketing platforms to ensure online presence and profitability, including omnichannel monitoring.</p>
+                                  </div>
+                                  <div class="info-block">
+                                      <h2 class="info-title">Direct Sales</h2>
+                                      <p class="info-text">Our experienced team develops a custom marketing plan using competitive intelligence, tracking tools, sales campaigns and brand maximization.</p>
+                                  </div>
+                              </div>
+                      
+                          </div>
+                          <div class="imaage-wrapper">
+                            <img class="main-image" src="Assets/images/core-3.jpg" alt="img">
+                            <div class="overlay-image">
+                                <img src="Assets/images/style-3.jpg" alt="img">
+                            </div>
+                        </div>
+                      </div>
+                      
+                 </div>
+              
+
+                 <!-- 7th section -->
+                 <div class="press-release-wrapper container">
+                  <div class="commoon-heading container">
+                      <p class="text-uppercase text-secondary fw-semibold">Press Release</p>
+                      <h2 >Discover the latest updates and media coverage on 
+                        <span class="position-relative d-inline-block text-warningg">
+                          Crescent
+                          <img src="Assets/images/underline-heading.svg" alt="underline" class="underrlinne-img position-absolute start-0">
+                        </span> Hotels &amp; Resorts in our comprehensive news library.
+                      </h2>
+                  </div>
+              
+                  <div class="slider-container">
+                    <button class="slick-prev slick-arrow">
+                      
+                    </button>
+                    <div class="slick-slider">
+                      <div class="cardz">
+                          <div class="swiper-slide">
+                              <div class="slider-card">
+                                  <div class="image-wrapper">
+                                      <img src="Assets/images/hotel-img-4.svg" alt="Hotel Image 1">
+                                  </div>
+                                  <div class="overlay-content">
+                                      <div class="content-detail">
+                                          <h1>Choice Hotels Expands in Kansas City with The Atrium, a Boutique Hotel Experience</h1>
+                                          <div class="separator-line"></div>
+                                          <p>The Modern Kansas City Property Reflects Local Culture with Thoughtful Design and Comfort</p>
+                                      </div>
+                                      <button class="learn-more-btn">
+                                          Learn More
+                                          <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <path d="M21.1452 7.60345L15.9839 12.7647C15.5 13.2889 14.6532 13.2889 14.1694 12.7647C13.6452 12.2809 13.6452 11.4341 14.1694 10.9502L17.1129 7.96636H2.19355C1.46774 7.96636 0.903229 7.40184 0.903229 6.67603C0.903229 5.9099 1.46774 5.38571 2.19355 5.38571H17.1129L14.1694 2.44216C13.6452 1.95829 13.6452 1.11152 14.1694 0.627645C14.6532 0.103452 15.5 0.103452 15.9839 0.627645L21.1452 5.78894C21.6694 6.27281 21.6694 7.11958 21.1452 7.60345Z" fill="#FDA704" />
+                                          </svg>
+                                      </button>
+                                  </div>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="cardz"><div class="swiper-slide">
+                          <div class="slider-card">
+                              <div class="image-wrapper">
+                                  <img src="Assets/images/hotel-img-4.svg" alt="Hotel Image 1">
+                              </div>
+                              <div class="overlay-content">
+                                  <div class="content-detail">
+                                      <h1>Choice Hotels Expands in Kansas City with The Atrium, a Boutique Hotel Experience</h1>
+                                      <div class="separator-line"></div>
+                                      <p>The Modern Kansas City Property Reflects Local Culture with Thoughtful Design and Comfort</p>
+                                  </div>
+                                  <button class="learn-more-btn">
+                                      Learn More
+                                      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M21.1452 7.60345L15.9839 12.7647C15.5 13.2889 14.6532 13.2889 14.1694 12.7647C13.6452 12.2809 13.6452 11.4341 14.1694 10.9502L17.1129 7.96636H2.19355C1.46774 7.96636 0.903229 7.40184 0.903229 6.67603C0.903229 5.9099 1.46774 5.38571 2.19355 5.38571H17.1129L14.1694 2.44216C13.6452 1.95829 13.6452 1.11152 14.1694 0.627645C14.6532 0.103452 15.5 0.103452 15.9839 0.627645L21.1452 5.78894C21.6694 6.27281 21.6694 7.11958 21.1452 7.60345Z" fill="#FDA704" />
+                                      </svg>
+                                  </button>
+                              </div>
+                          </div>
+                      </div></div>
+                      <div class="cardz"><div class="swiper-slide">
+                          <div class="slider-card">
+                              <div class="image-wrapper">
+                                  <img src="Assets/images/hotel-img-4.svg" alt="Hotel Image 1">
+                              </div>
+                              <div class="overlay-content">
+                                  <div class="content-detail">
+                                      <h1>Choice Hotels Expands in Kansas City with The Atrium, a Boutique Hotel Experience</h1>
+                                      <div class="separator-line"></div>
+                                      <p>The Modern Kansas City Property Reflects Local Culture with Thoughtful Design and Comfort</p>
+                                  </div>
+                                  <button class="learn-more-btn">
+                                      Learn More
+                                      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M21.1452 7.60345L15.9839 12.7647C15.5 13.2889 14.6532 13.2889 14.1694 12.7647C13.6452 12.2809 13.6452 11.4341 14.1694 10.9502L17.1129 7.96636H2.19355C1.46774 7.96636 0.903229 7.40184 0.903229 6.67603C0.903229 5.9099 1.46774 5.38571 2.19355 5.38571H17.1129L14.1694 2.44216C13.6452 1.95829 13.6452 1.11152 14.1694 0.627645C14.6532 0.103452 15.5 0.103452 15.9839 0.627645L21.1452 5.78894C21.6694 6.27281 21.6694 7.11958 21.1452 7.60345Z" fill="#FDA704" />
+                                      </svg>
+                                  </button>
+                              </div>
+                          </div>
+                      </div></div>
+                      <div class="cardz"><div class="swiper-slide">
+                          <div class="slider-card">
+                              <div class="image-wrapper">
+                                  <img src="Assets/images/hotel-img-4.svg" alt="Hotel Image 1">
+                              </div>
+                              <div class="overlay-content">
+                                  <div class="content-detail">
+                                      <h1>Choice Hotels Expands in Kansas City with The Atrium, a Boutique Hotel Experience</h1>
+                                      <div class="separator-line"></div>
+                                      <p>The Modern Kansas City Property Reflects Local Culture with Thoughtful Design and Comfort</p>
+                                  </div>
+                                  <button class="learn-more-btn">
+                                      Learn More
+                                      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M21.1452 7.60345L15.9839 12.7647C15.5 13.2889 14.6532 13.2889 14.1694 12.7647C13.6452 12.2809 13.6452 11.4341 14.1694 10.9502L17.1129 7.96636H2.19355C1.46774 7.96636 0.903229 7.40184 0.903229 6.67603C0.903229 5.9099 1.46774 5.38571 2.19355 5.38571H17.1129L14.1694 2.44216C13.6452 1.95829 13.6452 1.11152 14.1694 0.627645C14.6532 0.103452 15.5 0.103452 15.9839 0.627645L21.1452 5.78894C21.6694 6.27281 21.6694 7.11958 21.1452 7.60345Z" fill="#FDA704" />
+                                      </svg>
+                                  </button>
+                              </div>
+                          </div>
+                      </div></div>
+                      <div class="cardz"><div class="swiper-slide">
+                          <div class="slider-card">
+                              <div class="image-wrapper">
+                                  <img src="Assets/images/hotel-img-4.svg" alt="Hotel Image 1">
+                              </div>
+                              <div class="overlay-content">
+                                  <div class="content-detail">
+                                      <h1>Choice Hotels Expands in Kansas City with The Atrium, a Boutique Hotel Experience</h1>
+                                      <div class="separator-line"></div>
+                                      <p>The Modern Kansas City Property Reflects Local Culture with Thoughtful Design and Comfort</p>
+                                  </div>
+                                  <button class="learn-more-btn">
+                                      Learn More
+                                      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M21.1452 7.60345L15.9839 12.7647C15.5 13.2889 14.6532 13.2889 14.1694 12.7647C13.6452 12.2809 13.6452 11.4341 14.1694 10.9502L17.1129 7.96636H2.19355C1.46774 7.96636 0.903229 7.40184 0.903229 6.67603C0.903229 5.9099 1.46774 5.38571 2.19355 5.38571H17.1129L14.1694 2.44216C13.6452 1.95829 13.6452 1.11152 14.1694 0.627645C14.6532 0.103452 15.5 0.103452 15.9839 0.627645L21.1452 5.78894C21.6694 6.27281 21.6694 7.11958 21.1452 7.60345Z" fill="#FDA704" />
+                                      </svg>
+                                  </button>
+                              </div>
+                          </div>
+                      </div></div>
+                      <div class="cardz"><div class="swiper-slide">
+                          <div class="slider-card">
+                              <div class="image-wrapper">
+                                  <img src="Assets/images/hotel-img-4.svg" alt="Hotel Image 1">
+                              </div>
+                              <div class="overlay-content">
+                                  <div class="content-detail">
+                                      <h1>Choice Hotels Expands in Kansas City with The Atrium, a Boutique Hotel Experience</h1>
+                                      <div class="separator-line"></div>
+                                      <p>The Modern Kansas City Property Reflects Local Culture with Thoughtful Design and Comfort</p>
+                                  </div>
+                                  <button class="learn-more-btn">
+                                      Learn More
+                                      <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M21.1452 7.60345L15.9839 12.7647C15.5 13.2889 14.6532 13.2889 14.1694 12.7647C13.6452 12.2809 13.6452 11.4341 14.1694 10.9502L17.1129 7.96636H2.19355C1.46774 7.96636 0.903229 7.40184 0.903229 6.67603C0.903229 5.9099 1.46774 5.38571 2.19355 5.38571H17.1129L14.1694 2.44216C13.6452 1.95829 13.6452 1.11152 14.1694 0.627645C14.6532 0.103452 15.5 0.103452 15.9839 0.627645L21.1452 5.78894C21.6694 6.27281 21.6694 7.11958 21.1452 7.60345Z" fill="#FDA704" />
+                                      </svg>
+                                  </button>
+                              </div>
+                          </div>
+                      </div></div>
+                    </div>
+                    <button class="slick-next slick-arrow">
+                     
+                    </button>
+                  </div>
+                </div>
+                <!-- 8th section -->
+                <div class="common-text">
+                  <p>Connect With Us</p>
+                  <h2>We’d love to hear<!-- --> 
+                    <span>from you<img src="Assets/images/underline-heading.svg" alt="icon" width="20" height="20"></span> 
+                  </h2>
+                  <p>With teams and offices across the globe, Foxtcon Hospitality is always within reach. Whether you’re looking to partner, collaborate, or simply say hello—we’re here and ready to connect</p>
+                        </div>
+                <!-- map portion -->
+                        <div class="map-container ">
+                  <img  src="Assets/images/map-1.png" alt="">
+                        </div>
+                <!-- support section -->
+                       <div class="support-section d-flex">
+                   <div class="support">
+                    <p class="support-text">Support</p>
+                    <p class="support-description">Our friendly team is here to help</p>
+                    <h3 class="support-mail">support@foxtcon.com</h3>
+                   </div>
+                   <div class="sale">
+                    <p class="sale-text">Sale</p>
+                    <p class="sale-description">Question or queries? Get in touch</p>
+                    <h3 class="sale-mail">support@foxtcon.com</h3>
+                   </div>
+                   <div class="phone">
+                    <p class="phone-text">Phone</p>
+                    <p class="phone-description">Mon-Fri from 8 am to 5 pm</p>
+                    <h3 class="phone-mail">(816) 499-1531</h3>
+                   </div>
+                       </div>
+                
+                    
+                      
+                     
+        </main>
+
+        <footer class=" text-dark py-5">
+          <div class="container">
+            <div class="row">
+              <!-- Logo & About -->
+              <div class="col-md-3 mb-4">
+                <img src="Assets/images/foxtcon-color-logo.svg" alt="Foxtcon Logo" class="img-fluid mb-3" />
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt</p>
+                <div class="d-flex">
+                  <a href="#" class="text-warningg me-3 fs-5"><i class="fab fa-square-instagram"></i></a>
+                  <a href="#" class="text-warningg fs-5"><i class="fab fa-facebook"></i></a>
+                </div>
+              </div>
+        
+              <!-- Quick Links -->
+              <div class="col-md-3 mb-4">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                  <li class="mt-1"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Foxtcon Advantage</a></li>
+                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Management Services</a></li>
+                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Portfolio</a></li>
+                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Services</a></li>
+                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Latitudes By Crescent</a></li>
+                </ul>
+              </div>
+        
+              <!-- Site Links -->
+              <div class="col-md-3 mb-4">
+                <h5 class="fw-bold mb-3">Site Links</h5>
+                <ul class="list-unstyled">
+                  <li class="mt-1"><a href="#" class="text-dark text-decoration-none">
+                    <svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Privacy Policy</a></li>
+                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Disclaimer</a></li>
+                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Terms & Condition</a></li>
+                </ul>
+              </div>
+        
+              <!-- Contact Info -->
+              <div class="col-md-3 mb-4">
+                <h5 class="fw-bold mb-3">Stay Tuned With Us</h5>
+                <p><i class="fas fa-map-marker-alt me-2 text-muted"></i> 7300 NE Parvin Road, Kansas City MO 64117</p>
+                <p class="d-flex 
+                "><i class="fas fa-envelope me-2 text-muted mt-2"></i> sales@foxtcon.com</p>
+                <p><i class="fas fa-phone me-2 text-muted"></i> (816) 499–1531</p>
+              </div>
+            </div>
+        
+            <!-- Footer Bottom -->
+            <div class="text-center pt-2 ">
+              <p class="mb-0 small">All Rights Reserved © Foxtcon.com</p>
+            </div>
+          </div>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="index.js"></script>
+    </body>
+</html>

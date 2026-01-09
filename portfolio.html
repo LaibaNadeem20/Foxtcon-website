@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="./css/portfolio.css">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+                <div class="container-lg d-flex align-items-center justify-content-between flex-wrap">
+                  
+                  <!-- Logo -->
+                  <div class="logo-wrapper">
+                    <a href="index.html">
+                      <img src="Assets/images/foxtcon-logo.svg" alt="logo" class="img-fluid">
+                    </a>
+                  </div>
+              
+                  <!-- Menu (Desktop) -->
+                  <div class="menu-wrapper d-none d-lg-block">
+                    <ul class="nav">
+                      <li class="nav-item"><a class="nav-link text-white" href="advantage.html">Foxtcon Advantage</a></li>
+                      <li class="nav-item"><a class="nav-link text-white" href="management.html">Management Services</a></li>
+                      <li class="nav-item"><a class="nav-link text-white" href="portfolio.html">Portfolio</a></li>
+                      <li class="nav-item"><a class="nav-link text-white" href="/career">Careers</a></li>
+                    </ul>
+                  </div>
+              
+                  <!-- Sign In Button (Desktop) -->
+                  <div class="btn-nav d-none d-lg-block">
+                    <button class="btn btn-outline-light">Sign In</button>
+                  </div>
+              
+                  <!-- Mobile Toggle Button -->
+                  <div class="expand-toggle d-lg-none">
+                    <button class="toggle-btn" id="menuToggleBtn" aria-label="Toggle Menu">
+                      <span class="bar top-bar"></span>
+                      <span class="bar middle-bar"></span>
+                      <span class="bar bottom-bar"></span>
+                    </button>
+                  </div>
+                </div>
+              
+                <!-- Mobile Sidebar -->
+                <div class="mobile-sidebar" id="mobileSidebar">
+                  <ul class="nav flex-column">
+                    <li class="nav-item"><a class="nav-link" href="/foxtcon-advantage">Foxtcon Advantage</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/management-service">Management Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/career">Careers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sign In</a></li>
+                  </ul>
+                </div>
+              
+                <!-- Overlay -->
+                <div class="overlay" id="sidebarOverlay"></div>
+              </nav>
+        </header>
+        <main>
+            <div class="portfolio-hero-wrapper ">
+                <video autoplay="" loop="" playsinline="" disablepictureinpicture="" class="video-bg">
+                    <source src="https://foxtconhospitality.com/videos/home-video.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+                <div class="overlay">
+
+                </div>
+                <div class="container hero-content">
+                    <h1>We don't just manage properties. <span>We build legacies.</span>
+                    </h1>
+                    <div class="filter-container d-flex">
+                        <select name="brand" class="filter-select">
+                            <option value="">Select Brand</option>
+                            <option value="marriott">Marriott</option>
+                            <option value="hilton">Hilton</option>
+                            <option value="crescent">Crescent</option></select>
+                            <select name="selection" class="filter-select">
+                                <option value="">Select Type</option>
+                                <option value="luxury">Luxury</option>
+                                <option value="budget">Budget</option>
+                                <option value="business">Business</option>
+                            </select>
+                            <select name="location" class="filter-select">
+                                <option value="">Starts with Location</option>
+                                <option value="new">New York</option>
+                                <option value="los">Los Angeles</option>
+                                <option value="chi">Chicago</option>
+                            </select><div class="btn-wrapper">
+                                <button>Search</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2nd portion -->
+                <div class="portfolio-section container">
+                    <div class="d-flex justify-content-center align-items-center text-center my-4">
+                      <h2 class="underline-text position-relative text-warningg">
+                        Portfolio
+                        <img src="Assets/images/underline-heading.svg" alt="" class="underline-img position-absolute start-0  ">
+                      </h2>
+                    </div>
+                 
+                    <!-- 1st row -->
+                    <div class="portfolio-img row mt-5 w-100">
+                        <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                          <img alt="Williamsburg Inn" src="Assets/images/hotel-img-2.svg">
+                          <div class="content-overlay">
+                            <div class="content-header">
+                              <h3>Williamsburg Inn</h3>
+                            </div>
+                            <div class="content-footer d-flex justify-content-between align-items-center">
+                              <p class="mb-0">Williamsburg, VA</p>
+                              <a href="#" class="mb-0 text-white text-decoration-none">Visit Website</a>
+                            </div>
+                          </div>
+                          
+                        </div>
+                              <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                
+                                <img alt="Sunset Resort" src="Assets/images/hotel-img-3.svg">
+                                <div class="content-overlay">
+                                  <div class="content-header">
+                                  <h3>Sunset Resort</h3>
+                                </div>
+                                <div class="content-footer d-flex justify-content-between align-items-center">
+                                    <p>Miami, FL</p><a href="#">Visit Website</a>
+                                  </div>
+                                </div>
+                              </div>
+                                 
+                                    <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                      <div class="portfolio-card">
+                                      <img alt="Mountain Escape" src="Assets/images/hotel-img-4.svg">
+                                      <div class="content-overlay"><div class="content-header">
+                                        <h3>Mountain Escape</h3></div>
+                                        <div class="content-footer d-flex justify-content-between align-items-center">
+                                          <p>Aspen, CO</p><a href="#">Visit Website</a>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                    <div class="portfolio-card">
+                                      <img alt="Williamsburg Inn" src="Assets/images/hotel-img-2.svg">
+                                      <div class="content-overlay">
+                                        <div class="content-header">
+                                          <h3>Williamsburg Inn</h3>
+                                        </div>
+                                        <div class="content-footer d-flex justify-content-between align-items-center">
+                                          <p class="mb-0">Williamsburg, VA</p>
+                                          <a href="#" class="mb-0 text-white text-decoration-none">Visit Website</a>
+                                        </div>
+                                        
+                                      </div>
+                                      </div>
+                                        </div>
+                                          <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                            <div class="portfolio-card">
+                                            <img alt="Sunset Resort" src="Assets/images/hotel-img-3.svg">
+                                            <div class="content-overlay">
+                                              <div class="content-header">
+                                              <h3>Sunset Resort</h3>
+                                            </div>
+                                            <div class="content-footer d-flex justify-content-between align-items-center">
+                                                <p>Miami, FL</p><a href="#">Visit Website</a>
+                                              </div>
+                                            </div>
+                                          </div>
+                                              </div>
+                                                <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                                  <div class="portfolio-card">
+                                                  <img alt="Mountain Escape" src="Assets/images/hotel-img-4.svg">
+                                                  <div class="content-overlay"><div class="content-header">
+                                                    <h3>Mountain Escape</h3></div>
+                                                    <div class="content-footer d-flex justify-content-between align-items-center">
+                                                      <p>Aspen, CO</p><a href="#">Visit Website</a>
+                                                    </div>
+                                                  </div>
+                                                </div>
+                                              </div>
+                                              <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                                <div class="portfolio-card">
+                                                  <img alt="Williamsburg Inn" src="Assets/images/hotel-img-2.svg">
+                                                  <div class="content-overlay">
+                                                    <div class="content-header">
+                                                      <h3>Williamsburg Inn</h3>
+                                                    </div>
+                                                    <div class="content-footer d-flex justify-content-between align-items-center">
+                                                      <p class="mb-0">Williamsburg, VA</p>
+                                                      <a href="#" class="mb-0 text-white text-decoration-none">Visit Website</a>
+                                                    </div>
+                                                    
+                                                  </div>
+                                                  </div>
+                                                    </div>
+                                                      <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                                        <div class="portfolio-card">
+                                                        <img alt="Sunset Resort" src="Assets/images/hotel-img-3.svg">
+                                                        <div class="content-overlay">
+                                                          <div class="content-header">
+                                                          <h3>Sunset Resort</h3>
+                                                        </div>
+                                                        <div class="content-footer d-flex justify-content-between align-items-center">
+                                                            <p>Miami, FL</p><a href="#">Visit Website</a>
+                                                          </div>
+                                                        </div>
+                                                      </div>
+                                                          </div>
+                                                            <div class="portfolio-card col-md-6 col-lg-4 mb-3">
+                                                              <div class="portfolio-card">
+                                                              <img alt="Mountain Escape" src="Assets/images/hotel-img-4.svg">
+                                                              <div class="content-overlay"><div class="content-header">
+                                                                <h3>Mountain Escape</h3></div>
+                                                                <div class="content-footer d-flex justify-content-between align-items-center">
+                                                                  <p>Aspen, CO</p><a href="#">Visit Website</a>
+                                                                </div>
+                                                              </div>
+                                                            </div>
+                                                          </div>
+                                  
+                    </div>
+        
+                    <!-- 2nd row -->
+                   
+                  <!-- 3rd row -->
+                  
+                <div class="d-flex justify-content-center mt-4">
+                  <button class="portfolio-button">See More</button>
+                </div>
+                
+                  </div>
+                  <!-- 3rd portion -->
+                  <div class="container team-container">
+                    <!-- Heading -->
+                    <div class="team-heading">
+                      <h2>Meet <span>Our Team <img src="Assets/images/underline-heading.svg" alt="underline"></span></h2>
+                    </div>
+                
+                    <!-- Tabs -->
+                    <div class="tabs-btn my-4">
+                      <button class="active" data-filter="all">All Team</button>
+                      <button data-filter="Senior Leadership">Senior Leadership</button>
+                      <button data-filter="Operation">Operation</button>
+                      <button data-filter="Business Development">Business Development</button>
+                      
+                    </div>
+                
+                    <!-- Cards -->
+                    <div class="team-tab-content">
+                      <div class="row g-4">
+                
+                        <!-- 1 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Senior Leadership">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-1.jpg" alt="Principal Interactions Engineer">
+                            <div class="conteent-overlay">
+                              <!--  decorative SVG kept from your original  -->
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Principal Interactions Engineer</h1>
+                                <p>Senior Leadership</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 2 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Senior Leadership">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-2.jpg" alt="VP of Operations">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>VP of Operations</h1>
+                                <p>Senior Leadership</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 3 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Business Development">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-3.jpg" alt="Business Development Manager">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Business Development Manager</h1>
+                                <p>Business Development</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 4 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Finance">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-4.jpg" alt="Finance Analyst">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Finance Analyst</h1>
+                                <p>Finance</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 5 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="People &amp; Culture">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-5.jpg" alt="People &amp; Culture Lead">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>People &amp; Culture Lead</h1>
+                                <p>People &amp; Culture</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 6 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Senior Leadership">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-6.jpg" alt="Senior Leadership Advisor">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Senior Leadership Advisor</h1>
+                                <p>Senior Leadership</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 7 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Operation">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-7.jpg" alt="Operations Coordinator">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Operations Coordinator</h1>
+                                <p>Operation</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 8 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Business Development">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-8.jpg" alt="Business Analyst">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Business Analyst</h1>
+                                <p>Business Development</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 9 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4" data-role="Finance">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-9.jpg" alt="Finance Manager">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Finance Manager</h1>
+                                <p>Finance</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                
+                        <!-- extra cards -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4 extra-card d-none" data-role="Finance">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-4.jpg" alt="Finance Analyst">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Finance Analyst</h1>
+                                <p>Finance</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 5 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4 extra-card d-none" data-role="People &amp; Culture">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-5.jpg" alt="People &amp; Culture Lead">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>People &amp; Culture Lead</h1>
+                                <p>People &amp; Culture</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 6 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4 extra-card d-none" data-role="Senior Leadership">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-6.jpg" alt="Senior Leadership Advisor">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Senior Leadership Advisor</h1>
+                                <p>Senior Leadership</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 7 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4 extra-card d-none" data-role="Operation">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-7.jpg" alt="Operations Coordinator">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Operations Coordinator</h1>
+                                <p>Operation</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 8 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4 extra-card d-none" data-role="Business Development">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-8.jpg" alt="Business Analyst">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Business Analyst</h1>
+                                <p>Business Development</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                        <!-- 9 -->
+                        <div class="col-12 col-md-6 col-lg-4 mt-4 extra-card d-none" data-role="Finance">
+                          <article class="team-card h-100">
+                            <img src="Assets/images/profile-9.jpg" alt="Finance Manager">
+                            <div class="conteent-overlay">
+                              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="url(#paint0_linear_191_138633)"></path><g clip-path="url(#clip0_191_138633)"><path d="M43.3347 30.0481C43.2162 30.9963 43.125 31.9564 42.9792 32.9046C42.7706 34.2546 42.4056 35.5619 41.6577 36.7246C40.45 38.6044 38.5964 39.363 36.4856 39.6415C35.8029 39.7328 35.1131 39.7601 34.3747 39.8241V34.6801C34.5981 34.627 34.8245 34.5875 35.0527 34.5615C36.3836 34.4833 37.2441 33.7864 37.5499 32.517C37.8059 31.4503 37.9279 30.3586 38.1282 29.171H31.6453V20.239C31.7695 20.2089 31.8959 20.1891 32.0233 20.1797C35.7164 20.1797 39.4094 20.1797 43.1025 20.1797C43.1821 20.1845 43.2613 20.1948 43.3395 20.2105L43.3347 30.0481Z" fill="white"></path><path d="M16.6667 20.2143C18.0273 20.2025 19.3927 20.1847 20.7485 20.1823C23.0573 20.1764 25.3707 20.1823 27.6747 20.1823H28.3562C28.3693 20.4016 28.3882 20.5735 28.3894 20.7441C28.3894 23.2901 28.4107 25.8407 28.3835 28.3819C28.361 30.43 28.2472 32.4722 27.6985 34.4682C26.8558 37.5332 24.7829 39.317 21.6149 39.6489C20.8967 39.7236 20.1749 39.7674 19.4164 39.8255V34.6827C19.7008 34.6389 19.9853 34.5831 20.2733 34.5535C21.2665 34.4516 22.0345 34.0142 22.4659 33.0826C23.0336 31.8571 23.0739 30.5438 23.1438 29.1547C22.8048 29.1547 22.5145 29.1547 22.2241 29.1547L16.6667 29.1037V20.2143Z" fill="white"></path></g><defs><linearGradient id="paint0_linear_191_138633" x1="30" y1="0" x2="30" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC861"></stop><stop offset="1" stop-color="#EBAA2F"></stop></linearGradient><clipPath id="clip0_191_138633"><rect width="26.6667" height="19.6491" fill="white" transform="translate(16.6667 20.1758)"></rect></clipPath></defs></svg>
+                              <div class="content-box">
+                                <h1>Finance Manager</h1>
+                                <p>Finance</p>
+                              </div>
+                            </div>
+                          </article>
+                        </div>
+                
+                      </div><!-- /.row -->
+                    </div><!-- /.team-tab-content -->
+                
+                    <!-- See‑more (non‑functional placeholder) -->
+                    <div class="text-center mt-4">
+                      <button class="team-btn ">See More</button>
+                    </div>
+                  </div>
+                   
+                  <div class="common-text">
+                    <p>Connect With Us</p>
+                    <h2>We’d love to hear<!-- --> 
+                      <span>from you<img src="Assets/images/underline-heading.svg" alt="icon" width="20" height="20"></span> 
+                    </h2>
+                    <p>With teams and offices across the globe, Foxtcon Hospitality is always within reach. Whether you’re looking to partner, collaborate, or simply say hello—we’re here and ready to connect</p>
+                          </div>
+                  <!-- map portion -->
+                          <div class="map-container ">
+                    <img  src="Assets/images/map-1.png" alt="">
+                          </div>
+                  <!-- support section -->
+                         <div class="support-section d-flex">
+                     <div class="support">
+                      <p class="support-text">Support</p>
+                      <p class="support-description">Our friendly team is here to help</p>
+                      <h3 class="support-mail">support@foxtcon.com</h3>
+                     </div>
+                     <div class="sale">
+                      <p class="sale-text">Sale</p>
+                      <p class="sale-description">Question or queries? Get in touch</p>
+                      <h3 class="sale-mail">support@foxtcon.com</h3>
+                     </div>
+                     <div class="phone">
+                      <p class="phone-text">Phone</p>
+                      <p class="phone-description">Mon-Fri from 8 am to 5 pm</p>
+                      <h3 class="phone-mail">(816) 499-1531</h3>
+                     </div>
+                         </div>
+                  
+                        </main>
+                        
+                        <footer class=" text-dark py-5">
+                          <div class="container">
+                            <div class="row">
+                              <!-- Logo & About -->
+                              <div class="col-md-3 mb-4">
+                                <img src="Assets/images/foxtcon-color-logo.svg" alt="Foxtcon Logo" class="img-fluid mb-3" />
+                                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt</p>
+                                <div class="d-flex">
+                                  <a href="#" class="text-warningg me-3 fs-5"><i class="fab fa-square-instagram"></i></a>
+                                  <a href="#" class="text-warningg fs-5"><i class="fab fa-facebook"></i></a>
+                                </div>
+                              </div>
+                        
+                              <!-- Quick Links -->
+                              <div class="col-md-3 mb-4">
+                                <h5 class="fw-bold mb-3">Quick Links</h5>
+                                <ul class="list-unstyled">
+                                  <li class="mt-1"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Foxtcon Advantage</a></li>
+                                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Management Services</a></li>
+                                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Portfolio</a></li>
+                                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Services</a></li>
+                                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Latitudes By Crescent</a></li>
+                                </ul>
+                              </div>
+                        
+                              <!-- Site Links -->
+                              <div class="col-md-3 mb-4">
+                                <h5 class="fw-bold mb-3">Site Links</h5>
+                                <ul class="list-unstyled">
+                                  <li class="mt-1"><a href="#" class="text-dark text-decoration-none">
+                                    <svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                      <path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Privacy Policy</a></li>
+                                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Disclaimer</a></li>
+                                  <li class="mt-2"><a href="#" class="text-dark text-decoration-none"><svg width="10" height="12" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.81246 0.851562L9.47913 7.46615C9.79163 7.83073 9.99996 8.2474 9.99996 8.66406C9.99996 9.02865 9.79163 9.4974 9.47913 9.8099L2.81246 16.4245C2.34371 16.8932 1.61454 17.0495 0.989543 16.7891C0.364543 16.5286 -4.05312e-05 16.0078 -4.05312e-05 15.3307V1.9974C-4.05312e-05 1.3724 0.364543 0.747395 0.989543 0.486978C1.61454 0.226562 2.34371 0.382812 2.81246 0.851562Z" fill="#555555"></path></svg> Terms & Condition</a></li>
+                                </ul>
+                              </div>
+                        
+                              <!-- Contact Info -->
+                              <div class="col-md-3 mb-4">
+                                <h5 class="fw-bold mb-3">Stay Tuned With Us</h5>
+                                <p><i class="fas fa-map-marker-alt me-2 text-muted"></i> 7300 NE Parvin Road, Kansas City MO 64117</p>
+                                <p class="d-flex 
+                                "><i class="fas fa-envelope me-2 text-muted mt-2"></i> sales@foxtcon.com</p>
+                                <p><i class="fas fa-phone me-2 text-muted"></i> (816) 499–1531</p>
+                              </div>
+                            </div>
+                        
+                            <!-- Footer Bottom -->
+                            <div class="text-center pt-2 ">
+                              <p class="mb-0 small">All Rights Reserved © Foxtcon.com</p>
+                            </div>
+                          </div>
+                        </footer>
+                        
+                        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+                        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+                        <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+                        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+                        <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+                  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+                
+                        <script src="index.js"></script>
+       
+    </body>
+</html>
